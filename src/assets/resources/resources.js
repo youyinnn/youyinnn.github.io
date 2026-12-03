@@ -1,4 +1,4 @@
 /* eslint-disable no-unused-vars */
-var resourcesList = ["cache-1ypn8kr.js","code-theme-css-ef37e5d9.js"];
+var resourcesList = ["cache-i6n7yc.js","code-theme-css-ef37e5d9.js"];
 module.exports.list = resourcesList
   
